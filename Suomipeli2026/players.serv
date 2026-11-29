@@ -1,0 +1,35 @@
+set aifill 15
+
+# Make sure they are human
+aitoggle AI*1
+aitoggle AI*2
+aitoggle AI*3
+aitoggle AI*4
+aitoggle AI*5
+aitoggle AI*6
+aitoggle AI*7
+aitoggle AI*8
+aitoggle AI*9
+aitoggle AI*10
+aitoggle AI*11
+aitoggle AI*12
+aitoggle AI*13
+aitoggle AI*14
+aitoggle AI*15
+
+# Set nations
+playernation AI*1 "East German" 1 "wieder"
+playernation AI*2 "Australian" 1 "Jfordie"
+playernation AI*3 "Lithuanian" 1 "Modeemirotta"
+playernation AI*4 "Ukrainian" 1 "L1meE"
+playernation AI*5 "Mitanni" 1 "Shoilf"
+playernation AI*6 "Hephthalite" 1 "vainneliot"
+playernation AI*7 "Korean" 1 "ipilowe"
+playernation AI*8 "Transylvanian" 1 "xtzu"
+playernation AI*9 "Cornish" 1 "el_perdedor"
+playernation AI*10 "Viking" 1 "ollikka"
+playernation AI*11 "Teutonic" 1 "iHevimies"
+playernation AI*12 "British" 1 "jhh"
+playernation AI*13 "Karelian" 1 "paavo"
+playernation AI*14 "Holy Roman" 1 "meton"
+playernation AI*15 "Slovenian" 1 "brejker"
