@@ -769,7 +769,7 @@ Howitzer                  12   2    6    1    30   120   Big Siege
 
 Trireme                   1    1    8    1    10   30    Cargo 2
 Barge                     0    2    9    1    20   45    Cargo 3, NonMil
-Pirogue                   0    1    6    1    5    15    Only_Native_Attack
+Pirogue                   0    1    6    1    5    10    Only_Native_Attack
 Longboat                  1    2    8    1    4    30    Cargo 1, Only_Native_Attack, Unique
 Caravel                   1    2    9    1    10   40    Cargo 3, Only_Native_Attack
 Galleon                   0    2    12   1    20   50    Cargo 4
