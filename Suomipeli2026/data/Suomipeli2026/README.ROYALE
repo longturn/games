@@ -550,6 +550,12 @@ BUILDINGS:
   Theology), that acts as a second center of government that lowers
   corruption and waste.
 
+- Guerilla Warfare gives +20% defense against all attackers in the city
+  with the Palace and in the city with the Second (Ecclesiastical)
+  Palace. The bonus does not stack: a city with both palaces still gets
+  only +20%. It adds to the other city defense bonuses, such as City
+  Walls.
+
 - Courthouse: Make_Content = 1, and reduces to half any kind of waste
   (Trade, Shields or Food).
 

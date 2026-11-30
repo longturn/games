@@ -445,6 +445,7 @@ req2     = "None"
 flags    = ""
 graphic     = "a.guerilla_warfare"
 graphic_alt = "-"
+helptext = _("Units defending your capital (the city with the Palace) and the city with the Second Palace get +20% defense against all attackers. The bonus does not stack: if both palaces are in the same city, that city still gets only +20%. It adds to the other city defense bonuses, such as City Walls.")
 cost     = 400
 
 [advance_gunpowder]

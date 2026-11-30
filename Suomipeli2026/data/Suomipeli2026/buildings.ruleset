@@ -786,6 +786,12 @@ by rebuilding it in another city.\
 "), _("\
 Under Despotism the city containing the palace gains a +75% \
 gold bonus, and under Monarchy a +50% gold bonus.\
+"), _("\
+Once you know Guerilla Warfare, units defending the city with the \
+Palace get +20% defense against all attackers. The city with the \
+Second Palace gets the same bonus. If both palaces are in the same \
+city, the bonus is still only +20%. It adds to the other city \
+defense bonuses, such as City Walls.\
 ")
 
 [building_second_palace]
@@ -821,6 +827,12 @@ stationed in the city, or sabotage your buildings.\
 "), _("\
 Under Despotism the city containing the palace gains a +75% \
 gold bonus, and under Monarchy a +50% gold bonus.\
+"), _("\
+Once you know Guerilla Warfare, units defending the city with the \
+Second Palace get +20% defense against all attackers. The city with \
+the Palace gets the same bonus. If both palaces are in the same \
+city, the bonus is still only +20%. It adds to the other city \
+defense bonuses, such as City Walls.\
 ")
 
 [building_police_station]

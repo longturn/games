@@ -2635,6 +2635,27 @@ reqs    =
       "UnitClass", "Missile", "Local", FALSE
     }
 
+; Guerilla Warfare: +20% defense in the city with the Palace and in the
+; city with the Second Palace. Does not stack if both are in the same city.
+[effect_guerilla_palace_defense]
+type    = "Defend_Bonus"
+value   = 20
+reqs    =
+    { "type", "name", "range", "present"
+      "Tech", "Guerilla Warfare", "Player", TRUE
+      "Building", "Palace", "City", TRUE
+    }
+
+[effect_guerilla_second_palace_defense]
+type    = "Defend_Bonus"
+value   = 20
+reqs    =
+    { "type", "name", "range", "present"
+      "Tech", "Guerilla Warfare", "Player", TRUE
+      "Building", "Second Palace", "City", TRUE
+      "Building", "Palace", "City", FALSE
+    }
+
 [effect_city_walls_1]
 type    = "Unit_No_Lose_Pop"
 value   = 1
