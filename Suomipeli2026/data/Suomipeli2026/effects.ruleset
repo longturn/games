@@ -5975,21 +5975,6 @@ reqs    =
       "NationGroup", "Barbarian", "Player", FALSE
     }
 
-; Ancient partisans: Militia (NoBuild, Partisan role) appear from Monarchy
-; and Iron Working until Conscription, under any government except Anarchy.
-; After that the modern rules above apply.
-[effect_partisan_ancient]
-type    = "Inspire_Partisans"
-value   = 1
-reqs    =
-    { "type", "name", "range", "present"
-      "Tech", "Monarchy", "Player", TRUE
-      "Tech", "Iron Working", "Player", TRUE
-      "Tech", "Conscription", "Player", FALSE
-      "Gov", "Anarchy", "Player", FALSE
-      "NationGroup", "Barbarian", "Player", FALSE
-    }
-
 
 [effect_blah_to_wasting_food]
 type  = "Growth_Surplus_Pct"

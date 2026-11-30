@@ -1112,51 +1112,6 @@ Alpine Troops are highly mobile units as well as\
  excellent defenders.\
 ")
 
-[unit_militia]
-name          = _("Militia")
-class         = "Land"
-tech_req      = "Monarchy"
-obsolete_by   = "Partisan"
-graphic       = "u.militia"
-graphic_alt   = "u.warriors"
-sound_move    = "m_warriors"
-sound_move_alt = "m_generic"
-sound_fight   = "f_warriors"
-sound_fight_alt = "f_generic"
-build_cost    = 30
-pop_cost      = 1
-attack        = 2
-defense       = 2
-hitpoints     = 10
-firepower     = 1
-move_rate     = 2
-vision_radius_sq = 18
-transport_cap = 0
-fuel          = 0
-uk_happy      = 1
-uk_shield     = 1
-uk_food       = 1
-uk_gold       = 1
-flags         = "IgTer", "Capturer", "NoHome", "AddToCity", "NoBuild"
-roles         = "DefendOk", "Partisan"
-helptext      = _("\
-Militia are armed villagers who rise to defend their homeland when an\
- enemy conquers their city. Militia cannot be built; they only appear\
- as the ancient form of Partisans. Like Partisans, they have no home\
- city, are good at using the terrain to their advantage, and can join\
- a city to become part of the normal population again.\
-"), _("\
-A number of Militia are granted free when an enemy conquers your city\
- -- they automatically assume defensive positions in the surrounding\
- countryside -- but only under these conditions:\n\n\
- - You must know Monarchy and Iron Working, but not yet Conscription.\n\
- - At least three quarters of the citizens must have your nationality.\n\
- - Your government must not be Anarchy.\n\n\
-Each Militia granted reduces the size of the conquered city by one.\
- Once you know Guerilla Warfare, Partisans appear instead of Militia,\
- and existing Militia can be upgraded to Partisans.\
-")
-
 [unit_partisan]
 name          = _("Partisan")
 class         = "Land"
@@ -1204,11 +1159,6 @@ Partisans are guerilla fighters who are experts\
  - At least three quarters of the citizens must have your nationality.\n\
  - You must know about conscription.\n\
  - You must have Democracy, Communism, Monarchy, Fundamentalism, Federation or Republic as the government.\
-"), _("\
-Before you know Conscription, Militia appear instead under any government except\
- Anarchy, once you know Monarchy and Iron Working. Between Conscription and Guerilla Warfare the\
- granted units are still Militia. Each granted unit reduces the size of the\
- conquered city by one.\
 ")
 
 
