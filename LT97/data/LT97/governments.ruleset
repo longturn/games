@@ -81,8 +81,8 @@ _("\
 * Each worked tile that gives more than 2 Food, Shield, or Trade will\
  suffer a -1 penalty, unless the city working it is celebrating.\
  (Cities below size 3 will not celebrate.)\n\
-* Each city can support up to 2 units for free; further units each cost\
- 1 shield per turn.\n\
+* Each city can support up to 2 units for free, doubled to 4 in cities of size 9\
+ or more; further units each cost 1 shield per turn.\n\
 * Military units do not cause unhappiness even when deployed aggressively.\n\
 * Military units impose martial law. Each military unit inside a city\
  will force 1 unhappy citizen to become content, with no upper limit.\n\
@@ -94,7 +94,6 @@ _("\
 * Base production waste is 30%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -128,8 +127,8 @@ _("\
 * Each worked tile that gives more than 2 Food, Shield, or Trade will\
  suffer a -1 penalty, unless the city working it is celebrating.\
  (Cities below size 3 will not celebrate.)\n\
-* Each city can support up to 2 units for free; further units each cost\
- 1 shield per turn.\n\
+* Each city can support up to 2 units for free, doubled to 4 in cities of size 9\
+ or more; further units each cost 1 shield per turn.\n\
 * Unlike later governments, military units do not cause unhappiness even\
  when deployed aggressively.\n\
 * Military units impose martial law. Up to 3 military units inside a city\
@@ -141,7 +140,6 @@ _("\
  increases rapidly with distance from the capital (one third slower with\
  knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -174,8 +172,8 @@ _("\
 * Each worked tile that gives more than 2 Food, Shield, or Trade will\
  suffer a -1 penalty, unless the city working it is celebrating.\
  (Cities below size 3 will not celebrate.)\n\
-* Each city can support up to 2 units for free; further units each cost\
- 1 gold per turn.\n\
+* Each city can support up to 2 units for free, doubled to 4 in cities of size 9\
+ or more; further units each cost 1 gold per turn.\n\
 * Unlike later governments, military units do not cause unhappiness even\
  when deployed aggressively.\n\
 * Military units impose martial law. Up to 20 military units inside a city\
@@ -185,7 +183,6 @@ _("\
 * Base production waste is 10%. This increases rapidly with distance from\
  the capital (one third slower with knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -213,10 +210,11 @@ _("\
  Palace) get a +50% bonus to gold production.\n\
 * Celebrating cities produce one extra trade point for every tile which is\
  already producing trade. (Cities below size 3 will not celebrate.)\n\
-* Each city can support up to 3 units for free;\
- further units each cost 1 gold per turn.\n\
-* Each city tolerates up to 3 aggressively deployed military units;\
- each further unit causes 1 unhappy citizen.\n\
+* Each city can support up to 3 units for free, doubled to 6 in cities of size 9\
+ or more; further units each cost 1 gold per turn.\n\
+* Each city tolerates up to 3 aggressively deployed military units,\
+ doubled to 6 in cities of size 9 or more; each further unit causes\
+ 1 unhappy citizen.\n\
 * Military units impose martial law. Up to 3 military units inside a city\
  will each force 1 unhappy citizen to become content.\n\
 * Base corruption is 10%. This increases with distance from the capital\
@@ -224,8 +222,6 @@ _("\
 * Base production waste is 10%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\
- The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -256,18 +252,17 @@ _("\
  free of upkeep.\n\
 * If the player knows The Corporation there will be a +50% increase to\
  science production.\n\
-* Each city can support up to 3 units for free;\
- further units each cost 1 shield per turn.\n\
-* Each city tolerates up to 3 aggressively deployed military units;\
- each further unit causes 1 unhappy citizen.\n\
+* Each city can support up to 3 units for free, doubled to 6 in cities of size 9\
+ or more; further units each cost 1 shield per turn.\n\
+* Each city tolerates up to 3 aggressively deployed military units,\
+ doubled to 6 in cities of size 9 or more; each further unit causes\
+ 1 unhappy citizen.\n\
 * Military units impose martial law. Up to 3 military units inside a city\
  will each force 2 unhappy citizens to become content (the maximum\
  possible).\n\
 * Base corruption is 30%, but is not affected by distance to the capital.\n\
 * There is no production waste.\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\
- The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -306,17 +301,17 @@ _("\
 * Base science production is 40% lower than under other governments. (A\
  Fundamentalist city with a Library produces roughly as much science as a\
  city under another government does alone.)\n\
-* Each city can support up to 4 units for free; further units each cost\
- 2 gold per turn (except for Fanatics and Crusaders, which are free).\n\
-* Each city tolerates up to 2 aggressively deployed military units;\
- each further unit causes 1 unhappy citizen.\n\
+* Each city can support up to 2 units for free, doubled to 4 in cities of size 9\
+ or more; further units each cost 2 gold per turn (except for Fanatics\
+ and Crusaders, which are always free).\n\
+* Each city tolerates up to 2 aggressively deployed military units,\
+ doubled to 4 in cities of size 9 or more; each further unit causes\
+ 1 unhappy citizen.\n\
 * Base corruption is 15%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 15%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\
- The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -343,12 +338,13 @@ _("\
 * Each city gets 2 extra luxury points.\n\
 * Celebrating cities produce one extra trade point for every tile which is\
  already producing trade. (Cities below size 3 will not celebrate.)\n\
-* Each city can support up to 4 units for free; further units each cost\
- 2 gold per turn.\n\
+* Each city can support up to 2 units for free, doubled to 4 in cities of size 9\
+ or more; further units each cost 2 gold per turn.\n\
 * Science production is increased by 50%, or by 75% if the player knows\
  The Corporation.\n\
-* Each city tolerates up to 2 aggressively deployed military units;\
- each further unit causes 1 unhappy citizen.\n\
+* Each city tolerates up to 2 aggressively deployed military units,\
+ doubled to 4 in cities of size 9 or more; each further unit causes\
+ 1 unhappy citizen.\n\
 * There is no base level of corruption, but an increasing amount\
  with distance from the capital (half as much as with most other\
  governments). Knowledge of The Corporation eliminates this corruption.\n\
@@ -356,8 +352,6 @@ _("\
  capital.\n\
 * Has a senate that may prevent declaration of war.\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\
- The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -388,17 +382,16 @@ _("\
 * Celebrating cities produce a further trade point for every worked tile\
  (land or water) which is already producing trade. (Cities below size 3\
  will not celebrate.)\n\
-* Each city can support one unit for free; further units each cost\
- 1 shield per turn.\n\
-* Each city tolerates a single aggressively deployed military unit;\
- each further unit causes 1 unhappy citizen.\n\
+* Each city can support one unit for free, doubled to 2 in cities of size 9\
+ or more; further units each cost 1 shield per turn.\n\
+* Each city tolerates one aggressively deployed military unit,\
+ doubled to 2 in cities of size 9 or more; each further unit causes\
+ 1 unhappy citizen.\n\
 * Base corruption is 25%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 20%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\
- The number of units avoiding the military unhappiness will also double at this size.\n\
 ")
 
 ;------------------------------------------------------------------------
@@ -427,18 +420,17 @@ _("\
 * Celebrating cities produce a further trade point for every worked tile\
  (land or water) which is already producing trade. (Cities below size 3\
  will not celebrate.)\n\
-* Each city can support up to 2 units for free; further units each cost\
- 2 gold per turn.\n\
+* Each city can support one unit for free, doubled to 2 in cities of size 9\
+ or more; further units each cost 2 gold per turn.\n\
 * None of the cities can tolerate even a single aggressively deployed military unit;\
- The first one causes one unhappy citizen and additional units each cause 2 unhappy citizens.\n\
+ The first one causes one unhappy citizen and additional units each cause 2 unhappy citizens.\
+ This is the same in cities of all sizes.\n\
 * Base corruption is 5%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
 * Base production waste is 25%. This increases with distance from the\
  capital (half as fast with knowledge of Trade).\n\
 * Has a senate that may prevent declaration of war.\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
-* The number of free units will be doubled for cities of size 9 or more.\
- Unlike with other governments, the number of units avoiding the military unhappiness will NOT be doubled at this size.\n\
 ")
 
 
@@ -472,8 +464,8 @@ _("\
 * Celebrating cities produce a further trade point for every worked tile\
  (land or water) which is already producing trade. (Cities below size 3\
  will not celebrate.)\n\
-* Each city can support up to 6 units for free; further units each cost\
- 2 gold per turn.\n\
+* Each city can support up to 3 units for free, doubled to 6 in cities of size 9\
+ or more; further units each cost 2 gold per turn.\n\
 * Military units do not cause unhappiness even when deployed aggressively.\n\
 * Base corruption is 20%. This increases with distance from the capital\
  (half as fast with knowledge of The Corporation).\n\
@@ -481,7 +473,6 @@ _("\
  from the capital (one fifth slower with knowledge of Trade).\n\
 * Big cities of size 9 or more will get an extra 50% defense against land and sea attacks.\n\
 * The capital city will get 8 extra content citizens.\n\
-* The number of free units will be doubled for cities of size 9 or more.\n\
 ")
 
 ; /* <-- avoid gettext warnings

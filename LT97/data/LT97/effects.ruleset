@@ -4285,6 +4285,7 @@ reqs    =
       "UnitClass", "Sea", "Local"
     }
 
+; Cumulative with Port of Guangzhou, but not with Port Facility
 [effect_lighthouse_veteran]
 type    = "Veteran_Build"
 value   = 1
@@ -4295,7 +4296,6 @@ reqs    =
       "UnitFlag", "NonMil", "Local", FALSE
       "UnitFlag", "NoVeteran", "Local", FALSE
       "Building", "Port Facility", "City", FALSE
-	  "Building", "Port of Guangzhou", "City", FALSE
     }
 
 [effect_lighthouse_trireme_move]
@@ -4324,6 +4324,7 @@ reqs    =
       "TerrainClass", "Oceanic", "Adjacent"
     }
 
+; Cumulative with Port of Guangzhou, but not with Port Facility
 [effect_lighthouse_trireme_veteran]
 type    = "Veteran_Build"
 value   = 1
@@ -4334,7 +4335,6 @@ reqs    =
       "UnitFlag", "NonMil", "Local", FALSE
       "UnitFlag", "NoVeteran", "Local", FALSE
       "Building", "Port Facility", "City", FALSE
-	  "Building", "Port of Guangzhou", "City", FALSE
     }
 
 [effect_lighthouse_culture]

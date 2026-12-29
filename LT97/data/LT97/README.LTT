@@ -244,8 +244,8 @@ TERRAIN:
   take advantage of the shield bonus from Offshore Platforms.
 
 - Pollution may appear in Ocean tiles, and Transports can clean it
-  without the need of Workers/Engineers. Jungles and Forests are less
-  affected by global warming.
+  without the need of Workers/Engineers. Global warming is
+  disabled in LTX.serv, so pollution does not change terrain.
 
 - Cities on rivers always get roads, even before Bridge Building
   is known.
@@ -404,6 +404,8 @@ start) and Federation (available with Economics).
 
 - "Free Units": Means units free of Gold/Shield upkeep and also free of
   Military Unhappiness. By default 2 free units per city.
+  Both numbers are doubled in cities of size 9 or more (except the units
+  free of Military Unhappiness under Democracy).
 
 - "Mil Unhappiness": Most governments are affected by Military
   Unhappiness due to units out of cities/fortresses (same as Republic
@@ -844,6 +846,8 @@ FULL LIST OF WONDERS
 
 - "Lighthouse" 200, Obsolete by Engineering (Destroyer):
   +1 move, and Veteran built, for Trireme and Sea units.
+  Veteran bonus is cumulative with Port of Guangzhou, but not with
+  Port Facility.
 - "Magellan's Expedition" 400, Obsolete by Nuclear Power (that increases
   even more movement of sea units):
   +1 move, and +50% chance to become veteran, for Sea units (No

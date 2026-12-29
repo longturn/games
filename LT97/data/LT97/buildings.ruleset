@@ -526,7 +526,7 @@ graphic_alt	= "-"
 obsolete_by	=
     { "type", "name", "range"
     }
-build_cost	= 45
+build_cost	= 40
 upkeep		= 1
 sabotage	= 100
 sound		= "b_courthouse"
@@ -611,7 +611,7 @@ graphic_alt	= "-"
 obsolete_by	=
     { "type", "name", "range"
     }
-build_cost	= 40
+build_cost	= 35
 upkeep		= 1
 sabotage	= 100
 sound		= "b_granary"
@@ -739,7 +739,7 @@ graphic_alt	= "-"
 obsolete_by	=
     { "type", "name", "range"
     }
-build_cost	= 50
+build_cost	= 45
 upkeep		= 0
 sabotage	= 100
 sound		= "b_marketplace"
@@ -1032,12 +1032,14 @@ sabotage	= 0
 sound		= "b_port_facility"
 sound_alt	= "b_generic"
 helptext	= _("\
-Allows a city to build veteran sea units.  Also, damaged sea units\
+Allows a city to build veteran sea units. Also, damaged sea units\
  which stay in town for one full turn without moving are completely\
- restored.\
+ restored. Cogs are not affected.\
+"), _("\
+The veteran bonus is cumulative with that of the Lighthouse: if you also\
+ own a Lighthouse that is not obsolete, sea units built in this city start\
+ two veteran levels up instead of one.\
 ")
-; Includes Triremes, but not worth mentioning explicitly as unlikely
-; to happen
 
 [building_power_plant]
 name		= _("Power Plant")
@@ -1494,7 +1496,7 @@ graphic_alt	= "-"
 obsolete_by	=
     { "type", "name", "range"
     }
-build_cost	= 30
+build_cost	= 25
 upkeep		= 1
 sabotage	= 100
 sound		= "b_temple"
@@ -1962,7 +1964,12 @@ sound_alt	= "w_generic"
 helptext	= _("\
 Gives all your sea units 1 additional movement point (except Triremes \
 while moving on rivers). Makes all your new sea units veterans (for all \
-your cities).\
+your cities). Cogs are not affected.\
+"), _("\
+The veteran bonus is cumulative with that of the Port of Guangzhou: sea \
+units built in the city with the Port of Guangzhou start two veteran \
+levels up instead of one for as long as neither wonder is obsolete. It is \
+not cumulative with a Port Facility.\
 ")
 
 [building_magellans_expedition]
@@ -2118,7 +2125,7 @@ sabotage	= 0
 sound		= "w_marco_polos_embassy"
 sound_alt	= "w_generic"
 helptext	= _("\
-This stunning achievement makes it possible to reduce pollution and the risk of global warming on a global scale. Like everything this comes with a price. \
+This stunning achievement makes it possible to reduce pollution on a global scale. Like everything this comes with a price. \
 Production is reduced 25% and there is 40% less pollution for every player except for those with a government immune to intergovernmental treaties. Communism, fundamentalism, city states and anarchy are immune to this wonder.\
 ")
 
