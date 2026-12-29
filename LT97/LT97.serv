@@ -14,7 +14,7 @@ set fogofwar "DISABLED"		# test game
 #set unitwaittime 36000  # real game§
 #set fogofwar "ENABLED"		# real game
 
-set mgr_distance "7"
+set mgr_distance "-1"
 set mgr_foodneeded "ENABLED"
 set mgr_nationchance "50"
 set mgr_turninterval "1"
