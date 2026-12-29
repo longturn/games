@@ -1,0 +1,19 @@
+set aifill 7
+
+# Make sure they are human
+aitoggle AI*1
+aitoggle AI*2
+aitoggle AI*3
+aitoggle AI*4
+aitoggle AI*5
+aitoggle AI*6
+aitoggle AI*7
+
+# Set nations
+playernation AI*1 "Cornish" 1 "el_perdedor"
+playernation AI*2 "Mongol" 1 "freeve4h"
+playernation AI*3 "Mitanni" 1 "Shoilf"
+playernation AI*4 "Korean" 1 "chill"
+playernation AI*5 "Russian" 1 "alstocras"
+playernation AI*6 "British" 1 "NamelessTinCan"
+playernation AI*7 "Antarctican" 1 "evets"

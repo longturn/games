@@ -1,0 +1,8 @@
+#!/bin/sh
+
+GAMEID=LT97
+GAMENAME=LT97
+GAMEDIR=$HOME/server/LT97
+PORT=5097
+
+. ../rc.subr.fc21
