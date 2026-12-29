@@ -27,7 +27,7 @@ set huts 0
 set landmass 40
 set mapsize "PLAYER"
 set separatepoles enabled
-set specials 400
+set specials 300
 set startpos "ALL"
 set steepness 30
 set temperature 60
@@ -50,7 +50,7 @@ set endspaceship enabled
 set endturn 5000
 set flatpoles 0
 set foggedborders enabled
-set globalwarming disabled
+set globalwarming enabled
 set globalwarming_percent 20
 set happyborders "NATIONAL"
 set killcitizen enabled
@@ -63,17 +63,17 @@ set occupychance 0
 set rapturedelay 3
 set razechance 10
 set restrictinfra enabled
-set revolen 1
+set revolen 2
 set revolentype FIXED
 set savepalace enabled
 set spaceship_travel_time 150
 set startunits cccccwwwwwwxx
-set techleak 200
+set techleak 150
 set trade_revenue_style "CLASSIC"
 set unreachableprotects disabled
 
 # diplomacy, technology
-set civilwarsize 30
+set civilwarsize 20
 set conquercost 95                          # for getting techs with tech stealing/trading units
 set demography NnciwASLaMklOCqrbszPER
 set diplbulbcost 20
