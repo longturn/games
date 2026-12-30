@@ -60,7 +60,7 @@ set killstack enabled
 set killunhomed 0
 set nationset all
 set nuclearwinter enabled
-set nuclearwinter_percent 50
+set nuclearwinter_percent 100
 set occupychance 0
 set rapturedelay 3
 set razechance 10
